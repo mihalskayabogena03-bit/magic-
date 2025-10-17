@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magic Flowers</title>
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(270deg, #ffe6f2, #e6f0ff, #fff5f5);
+  background-size: 600% 600%;
+  animation: gradientMove 12s ease infinite;
+  color: #444;
+}
+
+/* 🌸 Анимация плавного движения градиента */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+    header {
+      background: linear-gradient(90deg, #f9d6e4, #c8e6f4);
+      color: #4b3b47;
+      text-align: center;
+      padding: 30px 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 36px;
+      margin: 0;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .phone {
+      margin-top: 8px;
+      display: inline-block;
+      font-size: 16px;
+      color: #5b4a5c;
+    }
+
+    .categories {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin: 25px 0;
+      flex-wrap: wrap;
+    }
+
+    .categories a {
+      text-decoration: none;
+      color: #555;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    .categories a:hover {
+      color: #ff8fab;
+    }
+
+    .products {
+      display: flex;
+      flex-direction: column; /* вертикальное размещение */
+      align-items: center;
+      gap: 40px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #ffeef4;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 350px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      padding-bottom: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 15px 15px 0 0;
+    }
+
+    .card h2 {
+      color: #705b72;
+      margin-top: 15px;
+    }
+
+    .card p {
+      font-size: 17px;
+      margin: 10px 0;
+    }
+
+    .buy-btn {
+      background: #ffb6c1;
+      color: #fff;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .buy-btn:hover {
+      background: #ff8fab;
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgba(255, 182, 193, 0.7);
+    }
+
+    footer {
+      text-align: center;
+      background: #f9d6e4;
+      padding: 15px;
+      color: #5b4a5c;
+      font-size: 15px;
+      margin-top: 30px;
+    }
+ /* 🌸 Анимация появления карточек при загрузке или прокрутке */
+.card {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+/* задержка для каждой карточки */
+.card:nth-child(1) {
+  animation-delay: 0.3s;
+}
+.card:nth-child(2) {
+  animation-delay: 0.6s;
+}
+.card:nth-child(3) {
+  animation-delay: 0.9s;
+}
+
+/* само движение и появление */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+} </style>
+</head>
+<body>
+
+  <header>
+    <h1>Цветочный магазин "Magic Flowers"</h1>
+    <p>Самые нежные букеты в городе 💐</p>
+    <div class="phone">Телефон: +7 (999) 123-45-67</div>
+  </header>
+
+  <nav class="categories">
+    <a href="#">День учителя</a>
+    <a href="#">Свадьба</a>
+    <a href="#">Годовщина</a>
+    <a href="#">День рождения</a>
+  </nav>
+
+  <section class="products">
+    <!-- 🌼 Карточка №1 -->
+    <div class="card">
+      <!-- вставь свою ссылку на фото вместо ссылки ниже -->
+      <img src="https://i.pinimg.com/736x/0d/2e/66/0d2e66124ff66d7ca3aee37d947082c7.jpg" alt="Букет 1">
+      <h2>Пионы</h2>
+      <p>49 000 тенге</p>
+      <button class="buy-btn">Купить</button>
+    </div>
+
+    <!-- 🌸 Карточка №2 -->
+    <div class="card">
+      <!-- вставь свою ссылку на фото -->
+      <img src="https://img.goodfon.com/wallpaper/nbig/e/a6/buket-lilii-hrizantemy.webp" alt="Букет 2">
+      <h2>Лилии</h2>
+      <p>55 000 тенге</p>
+      <button class="buy-btn">Купить</button>
+    </div>
+
+    <!-- 🌹 Карточка №3 -->
+    <div class="card">
+      <!-- вставь свою ссылку на фото -->
+      <img src="https://leaflor.ru/wp-content/uploads/2023/06/img_4546-1000x1000.jpg" alt="Букет 3">
+      <h2>Розы</h2>
+      <p>60 000 тенге</p>
+      <button class="buy-btn">Купить</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Magic Flowers — Создаём настроение с любовью 💗
+  </footer>
+
+</body>
+</html>
